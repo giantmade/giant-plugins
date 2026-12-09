@@ -1,42 +1,58 @@
-[tool.poetry]
+[project]
 name = "giant-plugins"
 version = "1.0.18"
 description = "Adds a generic list of plugins for use within projects"
-authors = ["Will-Hoey <will.hoey@giantdigital.co.uk>"]
-license = "MIT"
+authors = [{ name = "Will-Hoey", email = "will.hoey@giantdigital.co.uk" }]
+requires-python = ">=3.9,<4.0"
 readme = "README.md"
-homepage = "https://github.com/giantmade/giant-plugins"
-repository = "https://github.com/giantmade/giant-plugins"
-keywords = ["plugins", "app"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = [
+    "plugins",
+    "app",
+]
 classifiers = [
     "Environment :: Console",
     "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Documentation",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-include = [
-    "LICENSE",
-]
-packages = [
-    { include = "giant_plugins" }
+dependencies = [
+    "django-filer",
+    "giant-mixins",
+    "requests",
 ]
 
-[tool.poetry.dependencies]
-python = "^3.9"
-django-filer = "*"
-giant-mixins = "*"
-requests = "*"
+[project.urls]
+Homepage = "https://github.com/giantmade/giant-plugins"
+Repository = "https://github.com/giantmade/giant-plugins"
 
-[tool.poetry.dev-dependencies]
-pytest = "~7"
-black = "~22"
-django-cms = "~3"
-django = "~3"
-pytest-cov = "~4"
-pytest-django = "~3"
-six = "~1"
-django-polymorphic = "~3"
-pytest-mock = "<3.10"
+[dependency-groups]
+dev = [
+    "pytest>=7,<8",
+    "black>=22,<23",
+    "django-cms>=3,<4",
+    "django>=3,<4",
+    "pytest-cov>=4,<5",
+    "pytest-django>=3,<4",
+    "six>=1,<2",
+    "django-polymorphic>=3,<4",
+    "pytest-mock<3.10",
+    "django-mptt",
+    "setuptools<81",
+]
+
+[[tool.uv.index]]
+name = "testpypi"
+url = "https://test.pypi.org/simple/"
+publish-url = "https://test.pypi.org/legacy/"
+explicit = true
 
 [tool.black]
 line-length = 99
@@ -61,5 +77,15 @@ exclude = '''
 '''
 
 [build-system]
-requires = ["poetry>=0.12"]
-build-backend = "poetry.masonry.api"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["giant_plugins"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "giant_plugins",
+    "LICENSE",
+    "README.md",
+]
