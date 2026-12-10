@@ -27,8 +27,8 @@ class HeroImage(CMSPlugin, URLMixin):
         max_length=255,
         choices=RATIO_CHOICES,
         default=RATIO_SQUARE,
-        help_text="We recommend selecting the aspect ratio that most closely matches the image that you are using."
-        " We will use this to aid with the image position.",
+        help_text="We recommend selecting the aspect ratio that most closely matches the image"
+        " that you are using. We will use this to aid with the image position.",
     )
     cta_text = models.CharField(max_length=255, blank=True)
 
