@@ -1,6 +1,4 @@
-import pytest
-
-from . import models, cms_plugins
+from . import cms_plugins, models
 
 
 class TestDonatePlugin:

@@ -1,7 +1,6 @@
-from django.contrib import admin
-
 from cms.plugin_base import CMSPluginBase
 from cms.plugin_pool import plugin_pool
+from django.contrib import admin
 
 from giant_plugins.multilink import models
 
