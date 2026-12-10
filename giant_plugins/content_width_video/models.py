@@ -1,10 +1,10 @@
 from urllib.parse import parse_qs, urlparse
 
-import requests
 from cms.models import CMSPlugin
 from django.db import models
 from filer.fields.image import FilerImageField
 from mixins.models import VideoURLMixin
+import requests
 
 
 class ContentWidthVideo(CMSPlugin, VideoURLMixin):

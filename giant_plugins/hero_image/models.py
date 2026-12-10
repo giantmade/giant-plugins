@@ -1,8 +1,6 @@
-from django.db import models
-
 from cms.models import CMSPlugin
+from django.db import models
 from filer.fields.image import FilerImageField
-
 from mixins.models import URLMixin
 
 

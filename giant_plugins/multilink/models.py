@@ -1,8 +1,8 @@
-from django.db import models
-
 from cms.models import CMSPlugin
-from giant_plugins.utils import RichTextField
+from django.db import models
 from mixins.models import URLMixin
+
+from giant_plugins.utils import RichTextField
 
 
 class MultiLinkBlock(CMSPlugin):

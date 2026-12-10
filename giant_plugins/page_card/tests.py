@@ -1,5 +1,5 @@
-import pytest
 from cms.api import create_page
+import pytest
 
 from . import cms_plugins, models
 

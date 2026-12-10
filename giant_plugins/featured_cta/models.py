@@ -1,9 +1,9 @@
+from cms.models import CMSPlugin
 from django.core.exceptions import ValidationError
 from django.db import models
-
-from cms.models import CMSPlugin
-from giant_plugins.utils import RichTextField
 from mixins.models import URLMixin
+
+from giant_plugins.utils import RichTextField
 
 __all__ = ["FeaturedCTA"]
 

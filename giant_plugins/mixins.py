@@ -1,7 +1,6 @@
 from cms.plugin_base import CMSPluginBase
-from django.utils.module_loading import import_string
-
 from django.conf import settings
+from django.utils.module_loading import import_string
 
 
 class ExtendedPluginBase(CMSPluginBase):

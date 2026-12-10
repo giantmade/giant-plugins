@@ -1,7 +1,6 @@
 from cms.plugin_pool import plugin_pool
 
 from giant_plugins.mixins import ExtendedPluginBase
-from giant_plugins.page_card.forms import SmartLinkForm
 
 from . import models
 

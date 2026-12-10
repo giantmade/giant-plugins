@@ -1,4 +1,3 @@
-
 SECRET_KEY = "giant-plugins"
 
 
@@ -71,10 +70,10 @@ MIDDLEWARE = [
 
 SITE_ID = 1
 
-LANGUAGE_CODE = 'en-gb'
+LANGUAGE_CODE = "en-gb"
 
 LANGUAGES = [
-    ('en-gb', 'English'),
+    ("en-gb", "English"),
 ]
 SUMMERNOTE_CONFIG = (
     {

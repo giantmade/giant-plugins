@@ -1,10 +1,10 @@
+from cms.models import CMSPlugin
 from django.db import models
 from django.utils.html import strip_tags
 from django.utils.text import Truncator
-
-from cms.models import CMSPlugin
-from giant_plugins.utils import RichTextField
 from mixins.models import URLMixin
+
+from giant_plugins.utils import RichTextField
 
 
 class RichText(CMSPlugin, URLMixin):

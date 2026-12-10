@@ -1,5 +1,4 @@
 from cms.models import CMSPlugin
-
 from django.db import models
 
 
